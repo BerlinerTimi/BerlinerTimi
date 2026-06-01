@@ -1,16 +1,19 @@
-## Hi there 👋
+# ⚡ TIMOTHY KNOPP // THE ARCHITECT
 
-<!--
-**BerlinerTimi/BerlinerTimi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> *"Engineering the digital canvas for creators."*
 
-Here are some ideas to get you started:
+Welcome to my central system interface. I build the infrastructure, backend systems, and automated architectures that drive next-generation platforms. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌐 CURRENT OPERATION
+* 👑 **Founder, CTO & Lead Dev** at **[gottzentrale.de](https://www.gottzentrale.de)**
+* 🛰️ **Core Architect** behind the **@IAMGODMedia** ecosystem.
+
+### 🛠️ CORE TECH STACK & ARCHITECTURE
+* **Languages:** Static HTML, Vanilla JS, TypeScript, Swift, Python
+* **Focus:** System Architecture, Automation, Agentic Workflows, 3D Asset Integration & NFC-Systems
+
+### 📣 CONNECT WITH THE MATRIX
+* 🎬 **YouTube:** [@IAMGODMedia](https://youtube.com/@IAMGODMedia)
+* 🪐 **Platform:** [Gottzentrale](https://www.gottzentrale.de)
